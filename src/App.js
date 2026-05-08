@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 const API_BASE = process.env.REACT_APP_API_BASE || "http://localhost:8080";
 
@@ -384,6 +385,7 @@ function App() {
 
   return (
     <div style={styles.page}>
+      <Analytics />
       <style>{styles.media + styles.keyframes}</style>
 
       <div style={styles.container}>
